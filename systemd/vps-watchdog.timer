@@ -1,0 +1,10 @@
+[Unit]
+Description=Run vps-watchdog every 5 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+Unit=vps-watchdog.service
+
+[Install]
+WantedBy=timers.target
