@@ -1,0 +1,10 @@
+[Unit]
+Description=vps-watchdog health checks
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/vps-watchdog
+ExecStart=/usr/bin/python3 watchdog.py --config config.json
+User=root
