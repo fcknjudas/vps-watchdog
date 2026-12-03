@@ -1,0 +1,7 @@
+config.json
+state.json
+state.json.tmp
+watchdog.log
+__pycache__/
+*.pyc
+.venv/
