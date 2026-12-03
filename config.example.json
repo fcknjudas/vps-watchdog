@@ -1,0 +1,19 @@
+{
+  "disk": {
+    "paths": ["/"],
+    "warn_percent": 85
+  },
+  "memory": {
+    "warn_percent": 90
+  },
+  "load": {
+    "warn_per_cpu": 2.0
+  },
+  "services": ["nginx", "docker"],
+  "telegram": {
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "state_file": "state.json",
+  "cooldown_minutes": 180
+}
